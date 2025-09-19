@@ -1,0 +1,9 @@
+# @article{
+#     pywake2.5.0_2023,
+#     title={PyWake 2.5.0: An open-source wind farm simulation tool},
+#     author={Mads M. Pedersen, Alexander Meyer Forsting, Paul van der Laan, Riccardo Riva, Leonardo A. Alcayaga Romàn, Javier Criado Risco, Mikkel Friis-Møller, Julian Quick, Jens Peter Schøler Christiansen, Rafael Valotta Rodrigues, Bjarke Tobias Olsen and Pierre-Elouan Réthoré},
+#     url="https://gitlab.windenergy.dtu.dk/TOPFARM/PyWake",
+#     publisher={DTU Wind, Technical University of Denmark},
+#     year={2023},
+#     month={2}
+#     }
